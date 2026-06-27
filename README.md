@@ -1,16 +1,46 @@
-# adstacks_dashboard
+# Adstacks Media Admin Dashboard
 
-A new Flutter project.
+A production-ready, pixel-perfect, and fully responsive Admin Dashboard built using **Flutter**. This project was developed as a part of the Flutter Developer technical assessment for Adstacks Media.
 
-## Getting Started
+## 🚀 Live Demo
+**Check out the live application here:** [https://adstacks-dashboard-d5974.web.app](https://adstacks-dashboard-d5974.web.app)
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Key Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+-   **📱 Fully Responsive:** Optimized layout for Mobile, Tablet, and Desktop screen sizes.
+-   **🎨 Pixel Perfect UI:** Built following high-fidelity design standards using **Material 3**.
+-   **📊 Interactive Data:** Visual performance metrics implemented with `fl_chart`.
+-   **📅 Custom Calendar:** Integrated event management UI using `table_calendar`.
+-   **⚡ High Performance:** Optimized for web using the **HTML Renderer** to handle high-quality professional image assets without CORS issues.
+-   **🧱 Clean Architecture:** Follows a feature-first folder structure for scalability and maintainability.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+---
+
+## 🛠️ Tech Stack
+
+-   **Framework:** Flutter (Latest Stable)
+-   **Language:** Dart
+-   **Styling:** Material 3 & Google Fonts (Plus Jakarta Sans)
+-   **Charts:** fl_chart
+-   **Calendar:** table_calendar
+-   **Hosting:** Firebase Hosting
+
+---
+
+## 📁 Project Structure
+
+The project follows a **Feature-based Clean Architecture**:
+
+```text
+lib/
+├── core/
+│   ├── constants/      # App-wide colors and constants
+│   ├── theme/          # Custom Material 3 theme configuration
+│   └── utils/          # Responsive layout helpers
+└── features/
+    └── dashboard/
+        └── presentation/
+            ├── pages/    # Main Dashboard Screen
+            └── widgets/  # Reusable UI components (Sidebar, Chart, Banner, etc.)
